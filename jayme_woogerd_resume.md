@@ -24,6 +24,12 @@ author:
   <h4 class="heading-left">Experienced Software Engineer</h4>
   <h4 class="heading-right">April 2019-present</h4>
 </div>
+
+- backend-driven architecture, subgraphs, embedded frontend variations
+- tech lead, mentor for women engineers
+- ran series of experiments on link success, increasing conversion
+- v1 of the returning user experience
+- v1 of the privacy portal
 - tktktk
 - tktktk
 - tktktk
@@ -47,6 +53,8 @@ author:
 - Led effort to improve back-end unit test coverage from 60% to 85%
 - Implemented several business-critical third-party integrations (Salesforce, Mixpanel)
 
+**Technologies**: Node + Express, Postgres, Anglular v1
+
 <div class="heading">
   <h3 class="heading-left">[Rdio, Inc.](https://www.pandora.com/) (acquired by Pandora, Dec 2015)</h3>
   <h3 class="heading-right">San Francisco, CA</h3>
@@ -59,6 +67,8 @@ author:
 - Developed logic for automatic retries on failed billing attempts, reducing subscription churn by 30\%
 - Implemented an experiment to test user engagement for varying levels of ad debt using Facebook's Planout library
 - Maintained high-performance Django back-end system, which included triaging & fixing bugs and extending codebase to support new & updated features
+
+**Technologies**: Django
 
 <div class="heading">
   <h3 class="heading-left">[MTM Robotics](https://mtmrobotics.com/)</h3>
